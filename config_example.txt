@@ -1,0 +1,7 @@
+TOKEN = " " # str bot token
+tablet_link = "" # str google sheet tablet link
+
+invoices_chat_id = -4685483113 # integer invoices_chat_id
+
+proxy_url_str = "http://LOGIN:PASS@00.000.00.000:8000"
+is_run_with_proxy = True # bool True or False

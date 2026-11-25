@@ -1,0 +1,1 @@
+from handlers import start, quizavailable, quizreport, getchatid, chatfunc, locationsfunc, adminmenu, notificationsmenu, notifsettingshandler, notifkeyboardmenu, providersettings, providerhandler, partnerhandler, queuehandler, quizclosereport, locationsdell

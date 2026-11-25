@@ -1,0 +1,24 @@
+# Секреты и локальные конфиги
+.env
+.env.*
+!.env.example
+config.py
+db/database.db
+utils/credentials.json
+
+# IDE и окружение
+.idea/
+.venv/
+venv/
+__pycache__/
+db/__pycache__/
+handlers/__pycache__/
+utils/__pycache__/
+
+# Логи и локальные БД
+*.log
+*.log1
+*.log2
+*.log3
+*.log4
+*.log5
